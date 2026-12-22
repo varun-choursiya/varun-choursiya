@@ -1,63 +1,207 @@
-# 💫 About Me:
-Hey there! I'm a developer passionate about **Generative AI & Automation**. 
+<!-- ================= HEADER ================= -->
 
-* 📊 I enjoy transforming raw data into meaningful insights and creating impactful visualizations.
-* ⚡ Building projects that combine AI + real-world usability.
-* 🌱 Currently diving deeper into Advanced Machine Learning and LLM workflows.
+<div align="center">
+
+# VARUN CHOURSIYA
+
+### Machine Learning Engineer · AI/ML Systems Builder
+
+**Building intelligent systems. Turning experiments into applications.**
+
+<br/>
+
+<a href="https://www.varunchoursiya.dev">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8BAF7A?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/varun-choursiya-62b255266">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/varun-choursiya">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=varun-choursiya&style=flat-square&color=8BAF7A&label=PROFILE+VIEWS" />
+
+</div>
+
+---
+
+## `01` / ABOUT ME
+
+I'm a Computer Science graduate focused on **Machine Learning, Applied AI, and production-oriented software engineering.**
+
+I enjoy understanding how intelligent systems work, building practical applications, experimenting with models, and taking projects beyond notebooks into usable software.
+
+- Building end-to-end AI/ML applications.
+- Exploring model deployment and backend engineering.
+- Working with data, machine learning and deep learning.
+- Learning cloud infrastructure and MLOps.
+- Documenting engineering experiments and technical learnings.
+
+**Current philosophy:** Learn deeply. Build practically. Document honestly.
 
 ---
 
-## 🌐 Connect with Me:
-<p align="left">
-<a href="https://linkedin.com/in/varun-choursiya-62b255266/" target="blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn" /></a>
-<a href="https://x.com/Varun160604" target="blank"><img src="https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white&style=for-the-badge" alt="X" /></a>
-<a href="https://instagram.com/_varunchourasia_" target="blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white&style=for-the-badge" alt="Instagram" /></a>
-<a href="mailto:chourasaivarun16@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Email" /></a>
-</p>
+## `02` / TECHNICAL TOOLKIT
+
+<div align="center">
+
+### PROGRAMMING
+
+<img src="https://skillicons.dev/icons?i=python,js,sql&theme=dark" />
+
+### DATA & MACHINE LEARNING
+
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" />
+
+`Pandas` · `NumPy` · `Scikit-learn` · `TensorFlow` · `Machine Learning` · `Deep Learning` · `NLP` · `Computer Vision`
+
+### BACKEND & APPLICATIONS
+
+<img src="https://skillicons.dev/icons?i=fastapi,react,html,css&theme=dark" />
+
+`Streamlit` · `REST APIs` · `Firebase`
+
+### DATABASES & DEVOPS
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,vscode&theme=dark" />
+
+`Docker Compose` · `SQLite` · `Power BI`
+
+</div>
 
 ---
 
-## 💻 Tech Stack:
+## `03` / SELECTED ENGINEERING WORK
 
-### 🚀 Languages & Core
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🤖 AI & Data Science
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+### Customer Churn Prediction
 
-### 🌐 Frameworks & Databases
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![Streamlit](https://img.shields.io/badge/streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+**Machine Learning · Model Deployment**
 
-### 🛠️ Tools & Design
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+An end-to-end customer churn prediction application.
+
+- Random Forest classification
+- Model evaluation and analysis
+- FastAPI inference backend
+- Streamlit user interface
+- Docker Compose deployment
+
+**Focus:** ML engineering and deployment.
+
+<!-- Add your actual repository URL -->
+[Repository →](ADD_CUSTOMER_CHURN_REPOSITORY_URL)
+
+</td>
+<td width="50%" valign="top">
+
+### RE:SET
+
+**Android · Firebase · Productivity**
+
+A personal life-management application designed around routines, habits and progress tracking.
+
+- Android application
+- Firebase Authentication
+- Firestore data synchronization
+- Personal routine management
+
+**Focus:** Building practical mobile applications.
+
+<!-- Add your actual repository URL -->
+[Repository →](ADD_RESET_REPOSITORY_URL)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Truzon Solar CRM
+
+**Full-Stack Development · PWA**
+
+A CRM application built for solar business workflows.
+
+- Business workflow management
+- Web application development
+- Installable PWA experience
+
+**Focus:** Practical software engineering.
+
+[Live Demo →](https://truzon-solarcrm.vercel.app)
+
+<!-- Add your actual repository URL -->
+[Repository →](ADD_TRUZON_REPOSITORY_URL)
+
+</td>
+<td width="50%" valign="top">
+
+### More Experiments
+
+**Learning · Research · Development**
+
+Exploring machine learning, data science, intelligent applications and software engineering through practical projects.
+
+[Explore all repositories →](https://github.com/varun-choursiya?tab=repositories)
+
+</td>
+</tr>
+</table>
 
 ---
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=varun-choursiya&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=varun-choursiya&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=varun-choursiya&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=varun-choursiya&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## `04` / GITHUB ACTIVITY
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=varun-choursiya&show_icons=true&theme=transparent&hide_border=true&title_color=8BAF7A&icon_color=8BAF7A&text_color=C9D1D9&rank_icon=github" />
+
+<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=varun-choursiya&theme=transparent&hide_border=true&ring=8BAF7A&fire=8BAF7A&currStreakLabel=8BAF7A" />
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=varun-choursiya&layout=compact&theme=transparent&hide_border=true&title_color=8BAF7A&text_color=C9D1D9" />
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=varun-choursiya&icon=0&color=3)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## `05` / CURRENTLY EXPLORING
+
+| Area | Focus |
+|---|---|
+| Machine Learning | Model development and evaluation |
+| Deep Learning | Neural networks and practical applications |
+| Generative AI | LLMs and AI-powered applications |
+| Cloud | AWS and deployment infrastructure |
+| MLOps | Model lifecycle and automation |
+| Engineering | Advanced SQL, DSA and system architecture |
+
+---
+
+## `06` / LET'S CONNECT
+
+Interested in discussing Machine Learning, AI engineering, software development, research or collaboration?
+
+<div align="center">
+
+<a href="https://www.varunchoursiya.dev">
+  **PORTFOLIO**
+</a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/varun-choursiya-62b255266">
+  **LINKEDIN**
+</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/varun-choursiya">
+  **GITHUB**
+</a>
+
+<br/><br/>
+
+*Build. Experiment. Evaluate. Deploy. Repeat.*
+
+</div>
