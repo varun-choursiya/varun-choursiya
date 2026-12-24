@@ -140,7 +140,49 @@ Exploring data analytics, predictive modelling, AI applications and software eng
 Explore repositories ↗
 
 </td> </tr> </table>
+<h2 align="center">05 · TECHNICAL WRITING & PUBLICATIONS</h2>
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/PUBLICATION-BEYOND%20THE%20MODEL-304B57?style=for-the-badge&logo=hashnode&logoColor=7DD3C7"/>
+
+<br/>
+
+Beyond The Model
+
+Going beyond theory to understand how technology works in practice.
+
+Practical insights into Python Engineering, Machine Learning, Applied AI, MLOps and Software Development.
+
+<br/>
+
+<a href="https://varunstechnotes.hashnode.dev"> <img src="https://img.shields.io/badge/EXPLORE%20PUBLICATION-7DD3C7?style=for-the-badge&logo=hashnode&logoColor=0D1117"/> </a>
+
+</div>
+
+<br/>
+
+01 · MACHINE LEARNING IN PRACTICE
+
+Building an End-to-End Customer Churn Prediction System Using Machine Learning and Docker
+
+An end-to-end exploration of customer churn prediction, covering data analysis, model development, evaluation, API integration and containerized deployment.
+
+<img src="https://img.shields.io/badge/TOPICS-MACHINE%20LEARNING-304B57?style=flat-square"/> <img src="https://img.shields.io/badge-PYTHON-304B57?style=flat-square"/> <img src="https://img.shields.io/badge-DOCKER-304B57?style=flat-square"/>
+
+<br/>
+
+<a href="https://varunstechnotes.hashnode.dev/building-an-end-to-end-customer-churn-prediction-system-using-machine-learning-and-docker">
+<img src="https://img.shields.io/badge/READ%20ARTICLE-7DD3C7?style=for-the-badge&logo=hashnode&logoColor=0D1117"/>
+</a>
+
+<br/><br/>
+
+<div align="center">
+
+<a href="https://varunstechnotes.hashnode.dev">View All Articles →</a>
+
+</div>
 <h2 align="center">05 · GITHUB ANALYTICS</h2>
 
 <div align="center">
